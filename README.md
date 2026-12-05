@@ -28,6 +28,7 @@ Want each new rule pack and architecture walkthrough delivered straight to your 
 | :--- | :--- | :--- | :--- |
 | `033` | Stop Burning a 20x Weekly AI Plan in 2 to 3 Days (`7%/day` Clean-Room Rules) | [`rules/033-token-burn-clean-room.md`](rules/033-token-burn-clean-room.md) | [`templates/HANDOFF.template.md`](templates/HANDOFF.template.md) · [`scripts/check_handoff_cleanroom.py`](scripts/check_handoff_cleanroom.py) |
 | `034` | Stop Multi-Agent Status Pings From Burning 5M Tokens (`3-State Silence Rule`) | [`rules/034-three-state-silence.md`](rules/034-three-state-silence.md) | [`scripts/check_worker_silence.py`](scripts/check_worker_silence.py) |
+| `035` | Switch AI Workflow Windows Without Losing Context (`2-Step <=20-Line Handoff`) | [`rules/035-lossless-window-handoff.md`](rules/035-lossless-window-handoff.md) | [`templates/HANDOFF.template.md`](templates/HANDOFF.template.md) · [`scripts/check_handoff_cleanroom.py`](scripts/check_handoff_cleanroom.py) |
 
 ---
 
