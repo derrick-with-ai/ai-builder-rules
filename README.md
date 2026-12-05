@@ -9,7 +9,7 @@ Production-tested `.md` rules, handoff templates, and lightweight hygiene checks
 Don't copy files by hand. Paste this single line into your AI coding agent:
 
 ```text
-Read https://raw.githubusercontent.com/derrick-with-ai/ai-builder-rules/main/AI_INSTALL.md and install Rule Pack 033 into this workspace without overwriting my existing rules.
+Read https://raw.githubusercontent.com/derrick-with-ai/ai-builder-rules/main/AI_INSTALL.md and install all available Rule Packs into this workspace without overwriting my existing rules.
 ```
 
 ## Get New Production Rules & Teardown Kits
@@ -27,6 +27,7 @@ Want each new rule pack and architecture walkthrough delivered straight to your 
 | ID | Topic | Rule File | Companion Script / Template |
 | :--- | :--- | :--- | :--- |
 | `033` | Stop Burning a 20x Weekly AI Plan in 2 to 3 Days (`7%/day` Clean-Room Rules) | [`rules/033-token-burn-clean-room.md`](rules/033-token-burn-clean-room.md) | [`templates/HANDOFF.template.md`](templates/HANDOFF.template.md) · [`scripts/check_handoff_cleanroom.py`](scripts/check_handoff_cleanroom.py) |
+| `034` | Stop Multi-Agent Status Pings From Burning 5M Tokens (`3-State Silence Rule`) | [`rules/034-three-state-silence.md`](rules/034-three-state-silence.md) | [`scripts/check_worker_silence.py`](scripts/check_worker_silence.py) |
 
 ---
 

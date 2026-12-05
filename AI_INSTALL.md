@@ -21,3 +21,15 @@ When asked to install `033` (or all packs):
    python3 scripts/check_handoff_cleanroom.py HANDOFF.md
    ```
 5. Report a `<=10`-line diff summary to the user.
+
+---
+
+### Pack `034` - 3-State Multi-Agent Silence Rule (`Done / Blocked / Failed` Only)
+When asked to install `034` (or all packs):
+1. Locate the active workspace instruction file (check existing `.md` instruction files in the repository root; if none exists, ask the user which `.md` file they use before creating one).
+2. Fetch `https://raw.githubusercontent.com/derrick-with-ai/ai-builder-rules/main/rules/034-three-state-silence.md` and append its `## 3-State Multi-Agent Silence Discipline` block to that instruction file if not already present.
+3. Fetch `https://raw.githubusercontent.com/derrick-with-ai/ai-builder-rules/main/scripts/check_worker_silence.py`, save it to `scripts/check_worker_silence.py`, and run:
+   ```bash
+   python3 scripts/check_worker_silence.py --self-test
+   ```
+4. Report a `<=10`-line diff summary to the user.
