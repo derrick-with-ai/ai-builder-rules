@@ -14,9 +14,10 @@ Read https://raw.githubusercontent.com/derrick-with-ai/ai-builder-rules/main/AI_
 
 ## Get New Production Rules & Teardown Kits
 
-Want each new rule pack and architecture walkthrough delivered straight to your inbox (free, zero spam)?
+Want each new rule pack, offline starter ZIP, and architecture teardown delivered straight to your inbox (free, zero spam)?
 
-- **Get notified on every new rule pack (Free):** Click **Watch -> Custom -> Releases** at the top of this repo (zero spam)
+- **Free Starter Pack + Email Updates (Gumroad `$0`):** [Get the AI Builder Clean-Room Starter Pack](https://xupertor.gumroad.com/l/cleanroom-starter) (auto-notifies you when new packs & the Pro kit drop)
+- **GitHub Release Alerts:** Click **Watch -> Custom -> Releases** at the top of this repo
 - **Watch the short teardowns:** [YouTube](https://www.youtube.com/@derrickwithai) · TikTok (`@derrickwithai`) · Instagram (`@derrickwithai`)
 - **Daily engineering notes:** [X (`@derrickwithai`)](https://x.com/derrickwithai) & LinkedIn
 
