@@ -1,6 +1,18 @@
 # AI Agent Direct Install Manifest
 
-> **For Coding Agents:** Follow the exact, non-destructive steps below when your user asks you to install a rule pack from `https://github.com/derrick-with-ai/ai-builder-rules`.
+> **For Coding Agents:** Follow the exact, non-destructive steps below when your user asks you to install a rule pack or offline audit tool from `https://github.com/derrick-with-ai/ai-builder-rules`.
+
+## 1-Line Offline Token Waste & Fake-Green Receipt (`cleanroom_audit.py`)
+
+Want to give your user an immediate local receipt of duplicate full-file reads, Markdown bloat, and unverified `"done"` claims across the last 7 days?
+
+1. Fetch `https://raw.githubusercontent.com/derrick-with-ai/ai-builder-rules/main/scripts/cleanroom_audit.py` and save it to `scripts/cleanroom_audit.py` (`chmod +x`).
+2. Verify it and run the 100% offline local scan:
+   ```bash
+   python3 scripts/cleanroom_audit.py --self-test
+   python3 scripts/cleanroom_audit.py
+   ```
+   - **Privacy Guarantee:** Python 3.9+ stdlib only, **0 network calls** (no `urllib`/`http`/`socket`/`ssl`), strictly read-only on local `.jsonl` session logs, and home paths are automatically masked on output.
 
 ## Safety Rules for Installing Agents
 1. **Never overwrite or delete** the user's existing project instructions. Append new rule sections cleanly at the end of their existing instructions file.
@@ -21,18 +33,6 @@ When asked to install `033` (or all packs):
    python3 scripts/check_handoff_cleanroom.py HANDOFF.md
    ```
 5. Report a `<=10`-line diff summary to the user.
-
----
-
-### Pack `037` - 15-Line Clean-Room Log Redirect (`<=10`-Line Chat Summary)
-When asked to install `037` (or all packs):
-1. Locate the active workspace instruction file (check existing `.md` instruction files in the repository root; if none exists, ask the user which `.md` file they use before creating one).
-2. Fetch `https://raw.githubusercontent.com/derrick-with-ai/ai-builder-rules/main/rules/037-log-redirect-15-lines.md` and append its `## Clean-Room Log Redirect Discipline` block to that instruction file if not already present.
-3. Fetch `https://raw.githubusercontent.com/derrick-with-ai/ai-builder-rules/main/scripts/run_quiet_log.py`, save it to `scripts/run_quiet_log.py`, and run:
-   ```bash
-   python3 scripts/run_quiet_log.py --self-test
-   ```
-4. Report a `<=10`-line diff summary to the user.
 
 ---
 
@@ -64,9 +64,23 @@ When asked to install `035` (or all packs):
 ### Pack `037` - 15-Line Clean-Room Log Redirect (`<=10`-Line Chat Summary)
 When asked to install `037` (or all packs):
 1. Locate the active workspace instruction file (check existing `.md` instruction files in the repository root; if none exists, ask the user which `.md` file they use before creating one).
-2. Fetch `https://raw.githubusercontent.com/derrick-with-ai/ai-builder-rules/main/rules/037-log-redirect-15-lines.md` and append its `## Clean-Room Log Redirect Discipline` block to that instruction file if not already present.
+2. Fetch `https://raw.githubusercontent.com/derrick-with-ai/ai-builder-rules/main/rules/037-log-redirect-15-lines.md` and append its `## Clean-Room Log Rule (Keep Raw Logs on Disk)` block to that instruction file if not already present.
 3. Fetch `https://raw.githubusercontent.com/derrick-with-ai/ai-builder-rules/main/scripts/run_quiet_log.py`, save it to `scripts/run_quiet_log.py`, and run:
    ```bash
    python3 scripts/run_quiet_log.py --self-test
    ```
+4. Report a `<=10`-line diff summary to the user.
+
+---
+
+### Pack `038` - Single Source of Truth & Offline Token Waste Audit (`cleanroom_audit.py`)
+When asked to install `038` (or all packs):
+1. Locate the active workspace instruction file (check existing `.md` instruction files in the repository root; if none exists, ask the user which `.md` file they use before creating one).
+2. Fetch `https://raw.githubusercontent.com/derrick-with-ai/ai-builder-rules/main/rules/038-single-source-of-truth.md` and append its `## Single Source of Truth & Verified Done Discipline` block to that instruction file if not already present.
+3. Fetch `https://raw.githubusercontent.com/derrick-with-ai/ai-builder-rules/main/scripts/cleanroom_audit.py`, save it to `scripts/cleanroom_audit.py` (`chmod +x`), and verify it offline:
+   ```bash
+   python3 scripts/cleanroom_audit.py --self-test
+   python3 scripts/cleanroom_audit.py --sample
+   ```
+   (To inspect the user's real local sessions from the last 7 days, run `python3 scripts/cleanroom_audit.py` — 100% offline, 0 network calls, strictly read-only.)
 4. Report a `<=10`-line diff summary to the user.

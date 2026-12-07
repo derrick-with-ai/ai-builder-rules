@@ -1,8 +1,62 @@
 # AI Builder Rules
 
-Production-tested `.md` rules, handoff templates, and lightweight hygiene checks for engineers building real software and automated workflows with AI.
+Production-tested `.md` rules, handoff templates, and zero-dependency offline hygiene tools for engineers building real software and automated workflows with AI.
 
 > **Build with AI. Know when it's actually done.**
+> *Prompts beg. Hooks block.*
+
+## 1-Line Offline Token Waste & Fake-Green Receipt (`cleanroom_audit.py`)
+
+Audit your last 7 days of local **Claude Code** (`~/.claude/projects`) and **Codex** (`~/.codex/sessions`) sessions in one command — see how much quota went to **duplicate full-file reads**, **Markdown file bloat**, and **unverified `"done"` claims**:
+
+```bash
+python3 scripts/cleanroom_audit.py
+```
+
+Want to preview the receipt without touching your real session logs?
+
+```bash
+python3 scripts/cleanroom_audit.py --sample
+```
+
+**100% Offline Privacy Promise:**
+- **Zero network calls** (no `urllib`, `http`, `socket`, or `ssl` imports — nothing leaves your machine)
+- **Zero dependencies** (single file, Python 3.9+ standard library only, no `pip install`)
+- **Strictly read-only** (never modifies your `.jsonl` transcripts) and **screenshot-safe** (home directory prefixes are automatically masked)
+
+<details>
+<summary>Preview Sample Receipt (<code>python3 scripts/cleanroom_audit.py --sample</code>)</summary>
+
+```text
++====================================================================+
+|             AI CODING TOKEN WASTE & FAKE-GREEN RECEIPT             |
+|         cleanroom_audit v1.0.0  |  100% Offline Local Scan         |
++====================================================================+
+| Window   : Built-in Sample Fixture (Claude Code + Codex)           |
+| Sessions : 2 (1 Claude, 1 Codex) | 5 turns                         |
+| Tokens   : 2.0M (In 227.6K | Cache 1.8M | Out 12.3K)               |
++--------------------------------------------------------------------+
+| 1. DUPLICATE FULL-FILE READS (>=3 full reads)                      |
+|    Redundant Reads : 9 extra reads across 3 file(s)                |
+|    Wasted Context  : ~2,080 lines (~29.0K tok | 11.2% fresh in)    |
++--------------------------------------------------------------------+
+| 2. MARKDOWN / INSTRUCTION BLOAT ("Markdown File Manager")          |
+|    .md File Ops    : 8 / 19 ops (42.1%)                            |
+|    Verdict         : [!] HIGH - managing prose over code           |
++--------------------------------------------------------------------+
+| 3. UNVERIFIED "DONE" CLAIMS (Fake-Green Risk)                      |
+|    "Done/Fixed"    : 5 assistant completion claim(s)               |
+|    UNVERIFIED      : 3 claim(s) with NO exit-0 test (60.0%)        |
+|    Verdict         : [!] DANGER - prose over exit-0 proof          |
++--------------------------------------------------------------------+
+| Privacy  : 0 network calls. Paths masked. Safe to share.           |
+| Rules    : github.com/derrick-with-ai/ai-builder-rules             |
++====================================================================+
+```
+
+</details>
+
+---
 
 ## 1-Line Install (Paste Straight into Your Coding Agent)
 
@@ -31,18 +85,22 @@ Want each new rule pack, offline starter ZIP, and architecture teardown delivere
 | `034` | Stop Multi-Agent Status Pings From Burning 5M Tokens (`3-State Silence Rule`) | [`rules/034-three-state-silence.md`](rules/034-three-state-silence.md) | [`scripts/check_worker_silence.py`](scripts/check_worker_silence.py) |
 | `035` | Switch AI Workflow Windows Without Losing Context (`2-Step <=20-Line Handoff`) | [`rules/035-lossless-window-handoff.md`](rules/035-lossless-window-handoff.md) | [`templates/HANDOFF.template.md`](templates/HANDOFF.template.md) · [`scripts/check_handoff_cleanroom.py`](scripts/check_handoff_cleanroom.py) |
 | `037` | Stop 91 Raw Log Dumps From Blowing Up a 520K Context (`>15-Line Disk Redirect`) | [`rules/037-log-redirect-15-lines.md`](rules/037-log-redirect-15-lines.md) | [`scripts/run_quiet_log.py`](scripts/run_quiet_log.py) |
+| `038` | Stop Being a Markdown File Manager (`SSOT = 1` + Offline Token Waste & Fake-Green Audit) | [`rules/038-single-source-of-truth.md`](rules/038-single-source-of-truth.md) | [`scripts/cleanroom_audit.py`](scripts/cleanroom_audit.py) |
 
 ---
 
 ## Quick Start (60 Seconds)
 
-1. Copy the rules you need from `rules/` into your project's AI instructions file (`.md`).
-2. Copy `templates/HANDOFF.template.md` into your workspace root as `HANDOFF.md` and overwrite it in place after each milestone (`<=20` lines).
-3. Run the zero-dependency hygiene check before handing work to a fresh window:
-
-```bash
-python3 scripts/check_handoff_cleanroom.py HANDOFF.md
-```
+1. Run the 100% offline audit on your recent local AI sessions to see where tokens and verification are leaking:
+   ```bash
+   python3 scripts/cleanroom_audit.py
+   ```
+2. Copy the rules you need from `rules/` into your project's AI instructions file (`.md`).
+3. Copy `templates/HANDOFF.template.md` into your workspace root as `HANDOFF.md` and overwrite it in place after each milestone (`<=20` lines).
+4. Run the zero-dependency hygiene check before handing work to a fresh window:
+   ```bash
+   python3 scripts/check_handoff_cleanroom.py HANDOFF.md
+   ```
 
 ---
 
