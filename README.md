@@ -107,6 +107,13 @@ Read https://raw.githubusercontent.com/derrick-with-ai/ai-builder-rules/main/AI_
 - **Battle-tested in production:** Every rule comes from a real failure mode (context bloat, silent retries, unverified outputs), not toy demos.
 - **Zero fluff:** Copy, paste, run, and verify.
 
+---
+
+## Live 228B+ Token Proof-of-Work & Full 7-Gate Reference Harness
+
+- **Engineering Home & Closed-Loop Flywheels:** [derrick-with-ai.github.io](https://derrick-with-ai.github.io/) (daily audited token ledger across Codex, Claude Code, and Antigravity)
+- **Cleanroom Engineering Harness (`W1–W7` Full Boundary Gates & Sandboxes):** [derrick-with-ai.github.io/harness.html](https://derrick-with-ai.github.io/harness.html)
+
 ## License
 
 MIT License - see [`LICENSE`](LICENSE).
