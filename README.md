@@ -1,9 +1,9 @@
-# AI Builder Rules
+# AI Builder Rules — "Done" Needs a Receipt
 
-Production-tested `.md` rules, handoff templates, and zero-dependency offline hygiene tools for engineers building real software and automated workflows with AI.
+Production-tested `.md` guardrails, handoff templates, and zero-dependency offline audit tools for engineers shipping real software with **Claude Code, Cursor, and OpenAI Codex**.
 
-> **Build with AI. Know when it's actually done.**
-> *Prompts beg. Hooks block.*
+> **Coding agents say "done." Make them prove it.**  
+> *Battle-tested across 19 years in production engineering and 118B+ tokens running a 100+ agent fleet.*
 
 ## 1-Line Offline Token Waste & Fake-Green Receipt (`cleanroom_audit.py`)
 
@@ -66,14 +66,11 @@ Don't copy files by hand. Paste this single line into your AI coding agent:
 Read https://raw.githubusercontent.com/derrick-with-ai/ai-builder-rules/main/AI_INSTALL.md and install all available Rule Packs into this workspace without overwriting my existing rules.
 ```
 
-## Get New Production Rules & Teardown Kits
+## Get New Production Rules & Guardrail Releases
 
-Want each new rule pack, offline starter ZIP, and architecture teardown delivered straight to your inbox (free, zero spam)?
-
-- **Free Starter Pack + Email Updates (Gumroad `$0`):** [Get the AI Builder Clean-Room Starter Pack](https://xupertor.gumroad.com/l/cleanroom-starter) (auto-notifies you when new packs & the Pro kit drop)
-- **GitHub Release Alerts:** Click **Watch -> Custom -> Releases** at the top of this repo
-- **Watch the short teardowns:** [YouTube](https://www.youtube.com/@derrickwithai) · TikTok (`@derrickwithai`) · Instagram (`@derrickwithai`)
-- **Daily engineering notes:** [X (`@derrickwithai`)](https://x.com/derrickwithai) & LinkedIn
+- **GitHub Release Alerts:** Click **Watch -> Custom -> Releases** at the top of this repo (also notifies when the full **`Cleanroom Engineering Harness`** `W1–W7` pre-commit brake & mutation-probe repo opens)
+- **Weekly video teardowns:** [YouTube (`@derrickwithai`)](https://www.youtube.com/@derrickwithai) · TikTok (`@derrickwithai`) · Instagram (`@derrickwithai`)
+- **Engineering field notes:** [X (`@derrickwithai`)](https://x.com/derrickwithai)
 
 ---
 
