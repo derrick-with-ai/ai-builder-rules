@@ -1078,6 +1078,7 @@ def render_receipt(r: AuditReport) -> str:
         sep_border,
         _box_line("Privacy  : 0 network calls. Paths masked. Safe to share."),
         _box_line("Rules    : github.com/derrick-with-ai/ai-builder-rules"),
+        _box_line("Harness  : derrick-with-ai.github.io/harness.html"),
         _box_line("           Prompts beg. Hooks block."),
         top_border,
     ])
