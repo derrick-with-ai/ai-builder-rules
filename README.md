@@ -1,28 +1,35 @@
 # AI Builder Rules — "Done" Needs a Receipt
 
-Production-tested `.md` guardrails, handoff templates, and zero-dependency offline audit tools for engineers shipping real software with **Claude Code, Cursor, and OpenAI Codex**.
+> **On mobile right now?** Star this repository so it's waiting on your workstation tomorrow—or inspect the full 7-gate runtime enforcement specification at **[derrick-with-ai.github.io/harness.html](https://derrick-with-ai.github.io/harness.html)**.
 
-> **Coding agents say "done." Make them prove it.**  
-> *Battle-tested across 19 years in production engineering and 118B+ tokens running a 100+ agent fleet.*
+Production-tested `.md` boundary contracts, `<= 20`-line handoff templates, and zero-dependency offline audit tools for engineers shipping real software with **Claude Code, Cursor, OpenAI Codex CLI, and Antigravity**.
 
-## 1-Line Offline Token Waste & Fake-Green Receipt (`cleanroom_audit.py`)
+> **Prompts are suggestions. Put deterministic physics around your coding agents.**  
+> *Distilled from 19 years shipping production distributed systems and **[250B+ audited agent tokens](https://derrick-with-ai.github.io/)** running a 100+ agent fleet across three closed-loop production flywheels.*
 
-Audit your last 7 days of local **Claude Code** (`~/.claude/projects`) and **Codex** (`~/.codex/sessions`) sessions in one command — see how much quota went to **duplicate full-file reads**, **Markdown file bloat**, and **unverified `"done"` claims**:
+---
+
+## 10-Second Inspect-Then-Run Token Waste & Fake-Green X-Ray (`cleanroom_audit.py`)
+
+**`Zero outbound network calls (no urllib/http/socket)` · `Zero pip dependencies` · `Strictly read-only`**
+
+Download, inspect if desired, and audit your last 7 days of local **Claude Code** (`~/.claude/projects`) and **Codex** (`~/.codex/sessions`) transcripts—quantifying **duplicate full-file reads**, **Markdown instruction bloat**, and **unverified `"done"` claims**:
 
 ```bash
-python3 scripts/cleanroom_audit.py
+curl -fsSLO https://raw.githubusercontent.com/derrick-with-ai/ai-builder-rules/main/scripts/cleanroom_audit.py
+python3 cleanroom_audit.py
 ```
 
-Want to preview the receipt without touching your real session logs?
+Preview the receipt immediately on built-in synthetic fixtures without reading your real session logs:
 
 ```bash
-python3 scripts/cleanroom_audit.py --sample
+python3 cleanroom_audit.py --sample
 ```
 
-**100% Offline Privacy Promise:**
-- **Zero network calls** (no `urllib`, `http`, `socket`, or `ssl` imports — nothing leaves your machine)
-- **Zero dependencies** (single file, Python 3.9+ standard library only, no `pip install`)
-- **Strictly read-only** (never modifies your `.jsonl` transcripts) and **screenshot-safe** (home directory prefixes are automatically masked)
+**100% Offline Security Guarantee:**
+- **Zero network calls** (no `urllib`, `http`, `socket`, or `ssl` imports—nothing leaves your machine)
+- **Zero dependencies** (single file, Python 3.9+ standard library only, zero `pip install`)
+- **Strictly read-only** (never modifies your repo or `.jsonl` transcripts) and **screenshot-safe** (home directory prefixes are automatically masked)
 
 <details>
 <summary>Preview Sample Receipt (<code>python3 scripts/cleanroom_audit.py --sample</code>)</summary>
@@ -51,6 +58,7 @@ python3 scripts/cleanroom_audit.py --sample
 +--------------------------------------------------------------------+
 | Privacy  : 0 network calls. Paths masked. Safe to share.           |
 | Rules    : github.com/derrick-with-ai/ai-builder-rules             |
+| Harness  : derrick-with-ai.github.io/harness.html                  |
 +====================================================================+
 ```
 
@@ -58,9 +66,7 @@ python3 scripts/cleanroom_audit.py --sample
 
 ---
 
-## 1-Line Install (Paste Straight into Your Coding Agent)
-
-Don't copy files by hand. Paste this single line into your AI coding agent:
+## 1-Line Starter Rules Install (Paste Into Your Coding Agent)
 
 ```text
 Read https://raw.githubusercontent.com/derrick-with-ai/ai-builder-rules/main/AI_INSTALL.md and install all available Rule Packs into this workspace without overwriting my existing rules.
@@ -68,9 +74,9 @@ Read https://raw.githubusercontent.com/derrick-with-ai/ai-builder-rules/main/AI_
 
 ## Get New Production Rules & Guardrail Releases
 
-- **GitHub Release Alerts:** Click **Watch -> Custom -> Releases** at the top of this repo (also notifies when the full **`Cleanroom Engineering Harness`** `W1–W7` pre-commit brake & mutation-probe repo opens)
-- **Weekly video teardowns:** [YouTube (`@derrickwithai`)](https://www.youtube.com/@derrickwithai) · TikTok (`@derrickwithai`) · Instagram (`@derrickwithai`)
-- **Engineering field notes:** [X (`@derrickwithai`)](https://x.com/derrickwithai)
+- **GitHub Release Alerts:** Click **Watch -> Custom -> Releases** at the top of this repo
+- **Video teardowns & failure postmortems:** [YouTube (`@derrickwithai`)](https://www.youtube.com/@derrickwithai) · [TikTok (`@derrickwithai`)](https://www.tiktok.com/@derrickwithai)
+- **Daily engineering field notes:** [X (`@derrickwithai`)](https://x.com/derrickwithai)
 
 ---
 
@@ -86,33 +92,11 @@ Read https://raw.githubusercontent.com/derrick-with-ai/ai-builder-rules/main/AI_
 
 ---
 
-## Quick Start (60 Seconds)
+## Live 250B+ Token Proof-of-Work & Full 7-Gate Runtime Harness (`v1.2`)
 
-1. Run the 100% offline audit on your recent local AI sessions to see where tokens and verification are leaking:
-   ```bash
-   python3 scripts/cleanroom_audit.py
-   ```
-2. Copy the rules you need from `rules/` into your project's AI instructions file (`.md`).
-3. Copy `templates/HANDOFF.template.md` into your workspace root as `HANDOFF.md` and overwrite it in place after each milestone (`<=20` lines).
-4. Run the zero-dependency hygiene check before handing work to a fresh window:
-   ```bash
-   python3 scripts/check_handoff_cleanroom.py HANDOFF.md
-   ```
-
----
-
-## Design Principles
-
-- **Vendor-neutral:** Every rule works across any modern frontier + fast-tier model setup.
-- **Battle-tested in production:** Every rule comes from a real failure mode (context bloat, silent retries, unverified outputs), not toy demos.
-- **Zero fluff:** Copy, paste, run, and verify.
-
----
-
-## Live 228B+ Token Proof-of-Work & Full 7-Gate Reference Harness
-
-- **Engineering Home & Closed-Loop Flywheels:** [derrick-with-ai.github.io](https://derrick-with-ai.github.io/) (daily audited token ledger across Codex, Claude Code, and Antigravity)
-- **Cleanroom Engineering Harness (`W1–W7` Full Boundary Gates & Sandboxes):** [derrick-with-ai.github.io/harness.html](https://derrick-with-ai.github.io/harness.html)
+- **Engineering Home & Live 250B+ Token Ledger:** **[derrick-with-ai.github.io](https://derrick-with-ai.github.io/)** (synced every 15 minutes across OpenAI Codex, Claude Code, and Google Antigravity)
+- **Cleanroom Engineering Harness (`v1.2` — `$199/yr` Founding Annual Pass, L&D Expensable):** **[derrick-with-ai.github.io/harness.html](https://derrick-with-ai.github.io/harness.html)**  
+  Home-isolated `~/.cleanroom-os` runtime hooks (`.git/info/exclude`, zero company Git pollution), anti-reward-hacking test-diff lock + `< 3s` shadow-workspace diff mutation probe + tamper-evident `.cleanroom/receipt.json`, 1-command stateless cross-model blind diff review (`Claude writes -> fresh Codex audits`), and 5 reproducible failure sandboxes.
 
 ## License
 
